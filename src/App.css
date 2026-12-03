@@ -1,0 +1,126 @@
+
+.app {
+  width: 100%;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 32px;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #64748b;
+}
+
+.post-count {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 50px;
+  color: #475569;
+}
+
+/* Posts Grid */
+
+.posts-container {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 20px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* Post Card */
+
+.post-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  min-height: 260px;
+
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+
+  transition: 0.3s;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.post-card h3 {
+  font-size: 18px;
+  color: #2563eb;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+}
+
+.post-card p {
+  color: #475569;
+  line-height: 1.6;
+  font-size: 14px;
+  margin-bottom: 20px;
+  white-space: pre-line;
+}
+
+/* Buttons */
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.post-actions button {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.post-actions button:hover {
+  opacity: 0.8;
+}
+
+.edit-btn {
+  background: #0cb91a;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 25px;
+  }
+
+  .posts-container {
+    grid-template-columns: 1fr;
+  }
+}
